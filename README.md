@@ -36,12 +36,12 @@ the threshold, the buzzer gives an alert.
 This project provides a simple method to monitor
 environmental noise using Arduino.
 ## Project Demonstration
-
 ### Project Image 1
-![Project Image 1](photo1.jpeg)
+![Project Image 1](WhatsApp%20Image%202026-12-13%20at%201.05.41%20PM.jpeg)
 
 ### Project Image 2
-![Project Image 2](photo2.jpeg)
+![Project Image 2](WhatsApp%20Image%202026-12-13%20at%201.05.41%20PM%20(1).jpeg)
+
 ## Arduino Source Code
 
 [Click here to view the Arduino code](smart_noise_monitor.ino)
