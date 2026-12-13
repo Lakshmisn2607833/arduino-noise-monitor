@@ -1,47 +1,82 @@
+Arduino-Based Smart Noise Pollution Monitoring System
 
-# Arduino Noise Pollution Monitoring System
+1. Introduction
 
-## Introduction
-This project is designed to monitor noise levels
-in the surrounding environment using an Arduino
-and a sound sensor.
+This project uses an Arduino Uno and KY-038 sound sensor to monitor surrounding sound activity. It displays readings on a 16×2 LCD and provides visual and audible alerts based on noise levels.
 
-## Objectives
-- Monitor environmental noise levels.
-- Display noise levels on an LCD.
-- Alert users when noise exceeds a threshold.
-- Help reduce noise pollution.
+2. Objectives
 
-## Components Required
+- Monitor surrounding sound activity.
+- Display sensor readings on an LCD.
+- Classify noise into three categories.
+- Provide LED and buzzer alerts.
+
+3. Hardware Components
+
 - Arduino Uno
 - KY-038 Sound Sensor
-- 16x2 LCD Display
+- 16×2 I2C LCD
+- Green, Yellow and Red LEDs
 - Buzzer
-- Breadboard
-- Jumper Wires
+- Breadboard, jumper wires and resistors
 
-## Working Principle
-The sound sensor detects sound from the environment.
-The Arduino processes the sensor output and displays
-the noise level on the LCD. If the noise exceeds
-the threshold, the buzzer gives an alert.
+4. Pin Connections
 
-## Applications
-- Schools and colleges
-- Hospitals
-- Residential areas
-- Environmental monitoring
+Component| Arduino Pin
+Sound Sensor| A0
+Green LED| D2
+Yellow LED| D3
+Red LED| D4
+Buzzer| D5
+LCD SDA| A4
+LCD SCL| A5
 
-## Conclusion
-This project provides a simple method to monitor
-environmental noise using Arduino.
-## Project Demonstration
-### Project Image 1
-![Project Image 1](WhatsApp%20Image%202026-12-13%20at%201.05.41%20PM.jpeg)
+5. Working Principle
 
-### Project Image 2
-![Project Image 2](WhatsApp%20Image%202026-12-13%20at%201.05.41%20PM%20(1).jpeg)
+1. The sound sensor detects surrounding sound.
+2. Arduino reads analog values through A0.
+3. The program samples sound for 100 ms.
+4. It calculates the peak-to-peak value (maximum minus minimum).
+5. The reading is displayed on the LCD.
+6. LEDs and buzzer indicate the noise category.
 
-## Arduino Source Code
+6. Noise Classification
 
-[Click here to view the Arduino code](smart_noise_monitor.ino)
+Reading| Category| Indication
+Below 15| Normal| Green LED
+15–39| High| Yellow LED
+40 and above| Danger| Red LED + Buzzer
+
+7. Features
+
+- Real-time sound monitoring.
+- Peak-to-peak measurement.
+- Three-level LED indication.
+- Automatic buzzer alert.
+- LCD and Serial Monitor display.
+
+8. Applications
+
+- Schools and colleges.
+- Hospitals.
+- Residential areas.
+- Offices and workplaces.
+
+
+9. Future Enhancements
+
+- Wi-Fi or Bluetooth connectivity.
+- Noise data logging.
+- Calibrated dB measurement.
+- Online monitoring dashboard.
+
+10. Conclusion
+
+This project demonstrates a low-cost noise monitoring system using Arduino, a sound sensor, LCD, LEDs and buzzer to provide real-time sound activity alerts.
+
+11. Project Information
+
+- Domain: Electronics and Communication Engineering
+- Project Area: Embedded Systems
+- Controller: Arduino Uno
+- Programming: Arduino C/C++
