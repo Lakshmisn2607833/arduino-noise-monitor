@@ -80,3 +80,4 @@ This project demonstrates a low-cost noise monitoring system using Arduino, a so
 - Project Area: Embedded Systems
 - Controller: Arduino Uno
 - Programming: Arduino C/C++
+
