@@ -80,4 +80,13 @@ This project demonstrates a low-cost noise monitoring system using Arduino, a so
 - Project Area: Embedded Systems
 - Controller: Arduino Uno
 - Programming: Arduino C/C++
+## Arduino Source Code
 
+The complete Arduino program is available here:
+
+[View Arduino Code](smart_noise_monitor.ino)
+### Project Image 1
+![Project Image 1](WhatsApp%20Image%202026-12-13%20at%201.05.41%20PM.jpeg)
+
+### Project Image 2
+![Project Image 2](WhatsApp%20Image%202026-12-13%20at%201.05.41%20PM%20(1).jpeg)
