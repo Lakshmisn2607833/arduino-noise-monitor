@@ -37,8 +37,11 @@ This project provides a simple method to monitor
 environmental noise using Arduino.
 ## Project Demonstration
 
-[Click here to view the working project video](1000048031.mp4)
+### Project Image 1
+![Project Image 1](photo1.jpeg)
 
+### Project Image 2
+![Project Image 2](photo2.jpeg)
 ## Arduino Source Code
 
 [Click here to view the Arduino code](smart_noise_monitor.ino)
