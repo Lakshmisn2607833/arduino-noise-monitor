@@ -33,12 +33,12 @@ LCD SCL| A5
 
 5. Working Principle
 
-1. The sound sensor detects surrounding sound.
-2. Arduino reads analog values through A0.
-3. The program samples sound for 100 ms.
-4. It calculates the peak-to-peak value (maximum minus minimum).
-5. The reading is displayed on the LCD.
-6. LEDs and buzzer indicate the noise category.
+- The sound sensor detects surrounding sound.
+- Arduino reads analog values through A0.
+- The program samples sound for 100 ms.
+- It calculates the peak-to-peak value (maximum minus minimum).
+- The reading is displayed on the LCD.
+- LEDs and buzzer indicate the noise category.
 
 6. Noise Classification
 
